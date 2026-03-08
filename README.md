@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/BlazeStacks/zenova-releases/releases/download/v1.0.0/zenova-banner.png" alt="Zenova" width="600"/>
+  <img src="https://raw.githubusercontent.com/BlazeStacks/zenova-releases/main/zenova-icon-256.png" alt="Zenova" width="100"/>
 </p>
 
 <h1 align="center">Zenova</h1>
